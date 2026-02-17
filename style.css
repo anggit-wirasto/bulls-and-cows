@@ -1,0 +1,52 @@
+body {
+  background-color: #121212;
+  color: #ffffff;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.game-card {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  width: 100%;
+  max-width: 450px;
+  padding: 25px;
+}
+
+.btn-scratch {
+  width: 35px;
+  height: 35px;
+  padding: 0;
+  margin: 2px;
+  font-weight: bold;
+}
+
+.table-container {
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #333;
+}
+
+/* Custom Scrollbar for the table */
+.table-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.table-container::-webkit-scrollbar-track {
+  background: #1e1e1e;
+}
+
+.table-container::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 4px;
+}
+
+h2 {
+  letter-spacing: 2px;
+  font-weight: 700;
+}
